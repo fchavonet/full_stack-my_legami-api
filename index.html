@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Legami: API</title>
+    <meta name="description" content="An unofficial API providing structured data on Legami products for collection management tools and applications.">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Script -->
+    <script src="./script.js" defer></script>
+</head>
+
+<body class="w-full min-h-screen p-2 flex flex-col justify-center items-center text-xs text-slate-900">
+    <main class="flex flex-col lg:flex-row gap-4">
+        <section class="flex flex-col gap-2 border border-slate-300 rounded-lg">
+            <h1 class="w-full px-2 py-2 text-sm sm:text-lg lg:text-xl font-semibold text-center border-b border-slate-300">My Legami: API</h1>
+
+            <p class="px-2">
+                This service provides structured data on <a class="text-sky-700" href="https://www.legami.com/" target="_blank" rel="noopener noreferrer">Legami</a> products, with an initial focus on the erasable pen range.
+                <br>
+                It enables developers to easily create tools and applications around Legami collections.
+                <br>
+                The API is open source and free to use, designed to simplify product identification, discovery, and collection management.
+            </p>
+
+            <h2 class="px-2 text-base font-semibold">API Documentation</h2>
+
+            <div class="px-2">
+                <h3 class="mb-1 text-sm font-semibold">API Endpoints</h3>
+
+                <ul class="flex flex-col gap-2">
+                    <li>
+                        <code class="px-2 py-1 relative flex flex-col font-mono text-sky-700 rounded bg-slate-100">
+                            <a class="cursor-pointer" href="./api/v1/meta.json" target="_blank" rel="noopener noreferrer">
+                                api/v1/meta.json
+                            </a>
+
+                            <i class="bi bi-copy absolute right-2 top-1/2 -translate-y-1/2 cursor-pointer hover:text-sky-900 transition-colors"
+                               onclick="copyToClipboard('api/v1/meta.json', this)"
+                               title="Copy to clipboard">
+                            </i>
+                        </code>
+
+                        <p class="px-2">Returns API metadata and product statistics.</p>
+                    </li>
+
+                    <li>
+                        <code class="px-2 py-1 relative flex flex-col font-mono text-sky-700 rounded bg-slate-100">
+                            <a class="cursor-pointer" href="./api/v1/products.json" target="_blank" rel="noopener noreferrer">
+                                api/v1/products.json
+                            </a>
+
+                            <i class="bi bi-copy absolute right-2 top-1/2 -translate-y-1/2 cursor-pointer hover:text-sky-900 transition-colors"
+                               onclick="copyToClipboard('api/v1/products.json', this)"
+                               title="Copy to clipboard">
+                            </i>
+                        </code>
+
+                        <p class="px-2">Returns an array of all products with their available data.</p>
+                    </li>
+
+                    <li>
+                        <code class="px-2 py-1 relative flex flex-col font-mono text-sky-700 rounded bg-slate-100">
+                            <a class="cursor-pointer" href="./api/v1/collections/the-real-ones.json" target="_blank" rel="noopener noreferrer">
+                                api/v1/collections/{collection_slug}.json
+                            </a>
+
+                            <i class="bi bi-copy absolute right-2 top-1/2 -translate-y-1/2 cursor-pointer hover:text-sky-900 transition-colors"
+                               onclick="copyToClipboard('api/v1/collections/the-real-ones.json', this)"
+                               title="Copy to clipboard">
+                            </i>
+                        </code>
+
+                        <p class="px-2">Returns products from a specified collection (<span class="italic">e.g. collections/the-real-ones.json</span>).</p>
+                    </li>
+
+                    <li>
+                        <code class="px-2 py-1 relative flex flex-col font-mono text-sky-700 rounded bg-slate-100">
+                            <a class="cursor-pointer" href="./api/v1/products/1.json" target="_blank" rel="noopener noreferrer">
+                                api/v1/products/{product_id}.json
+                            </a>
+
+                            <i class="bi bi-copy absolute right-2 top-1/2 -translate-y-1/2 cursor-pointer hover:text-sky-900 transition-colors"
+                               onclick="copyToClipboard('api/v1/products/1.json', this)"
+                               title="Copy to clipboard">
+                            </i>
+                        </code>
+
+                        <p class="px-2">Returns a single product object (<span class="italic">e.g. products/1.json</span>).</p>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="px-2">
+                <h3 class="mb-1 text-sm font-semibold">Product Object Properties</h3>
+
+                <p class="mb-2 px-2">
+                    Product objects represent individual Legami products with structured metadata for display, search, identification, and collection management.
+                </p>
+
+                <ul class="px-2 py-1 flex flex-col font-mono rounded bg-slate-100">
+                    <li><code class="text-sky-700">id</code> <i class="bi bi-arrow-right"></i> Unique product identifier.</li>
+                    <li><code class="text-sky-700">range</code> <i class="bi bi-arrow-right"></i> Product range.</li>
+                    <li><code class="text-sky-700">reference</code> <i class="bi bi-arrow-right"></i> Manufacturer product reference.</li>
+                    <li><code class="text-sky-700">number</code> <i class="bi bi-arrow-right"></i> Product number within the catalog.</li>
+                    <li><code class="text-sky-700">name</code> <i class="bi bi-arrow-right"></i> Product name.</li>
+                    <li><code class="text-sky-700">quote</code> <i class="bi bi-arrow-right"></i> Text displayed on the product.</li>
+                    <li><code class="text-sky-700">ink_color</code> <i class="bi bi-arrow-right"></i> Product ink color.</li>
+                    <li><code class="text-sky-700">collection</code> <i class="bi bi-arrow-right"></i> Product collection.</li>
+                    <li><code class="text-sky-700">release_year</code> <i class="bi bi-arrow-right"></i> Release year, or null if unknown.</li>
+                    <li><code class="text-sky-700">edition</code> <i class="bi bi-arrow-right"></i> Product edition.</li>
+                    <li><code class="text-sky-700">set</code> <i class="bi bi-arrow-right"></i> Associated product set or standalone status.</li>
+                    <li><code class="text-sky-700">notes</code> <i class="bi bi-arrow-right"></i> Additional product information.</li>
+                    <li><code class="text-sky-700">image</code> <i class="bi bi-arrow-right"></i> Product image URL.</li>
+                </ul>
+            </div>
+
+            <div class="mb-2 px-2">
+                <h3 class="mb-1 text-sm font-semibold">API Status</h3>
+                <p id="api-status" class="px-2 flex flex-wrap items-center font-mono gap-2"></p>
+            </div>
+        </section>
+
+        <section class="w-full lg:w-80 flex flex-col gap-2 border border-slate-300 rounded-lg">
+            <div class="flex flex-col gap-2">
+                <h2 class="w-full px-2 py-2 text-base sm:text-lg font-semibold text-center border-b border-slate-300">Test the API</h2>
+
+                <div class="px-2 flex flex-col">
+                    <label for="collection-select">Select a collection:</label>
+
+                    <select id="collection-select" class="p-1 font-mono rounded bg-slate-100 disabled:text-slate-300 cursor-pointer disabled:cursor-not-allowed" disabled>
+                        <option value="">Choose a collection</option>
+                    </select>
+                </div>
+
+                <div class="px-2 flex flex-col">
+                    <label for="product-select">Select a product:</label>
+
+                    <select id="product-select" class="p-1 font-mono rounded bg-slate-100 disabled:text-slate-300 cursor-pointer disabled:cursor-not-allowed" disabled>
+                        <option value="">First, choose a collection</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="h-full flex flex-col">
+                <h2 class="px-2 text-base font-semibold">Product Details</h2>
+
+                <div id="product-details" class="h-full mb-2 px-4 flex flex-col justify-between items-start gap-2">
+                    <p>No collection selected.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p class="mt-2 px-4 text-center">
+            This is an unofficial project and is not affiliated with or endorsed by
+            <a class="text-sky-700" href="https://www.legami.com/" target="_blank" rel="noopener noreferrer">Legami</a>.
+            All product names, trademarks, and images belong to their respective owners.
+        </p>
+    </footer>
+</body>
+
+</html>
