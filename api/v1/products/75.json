@@ -1,0 +1,15 @@
+{
+  "id": 75,
+  "range": "Erasable Pen",
+  "reference": "EP0054",
+  "number": "054",
+  "name": "Cat",
+  "quote": "The Dark Side of the Meow",
+  "ink_color": "Purple",
+  "collection": "The Real Ones",
+  "release_year": 2025,
+  "edition": "Limited Edition",
+  "set": "Boo Crew",
+  "notes": "",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/054.webp"
+}

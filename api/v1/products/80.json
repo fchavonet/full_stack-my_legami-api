@@ -1,0 +1,15 @@
+{
+  "id": 80,
+  "range": "Erasable Pen",
+  "reference": "EP0059",
+  "number": "059",
+  "name": "Mouse",
+  "quote": "Merry Squeakmas",
+  "ink_color": "Green",
+  "collection": "The Real Ones",
+  "release_year": 2025,
+  "edition": "Limited Edition",
+  "set": "The Nutcracker",
+  "notes": "",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/059.webp"
+}

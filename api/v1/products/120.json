@@ -1,0 +1,15 @@
+{
+  "id": 120,
+  "range": "Erasable Pen",
+  "reference": "HPEP0002",
+  "number": "002",
+  "name": "Hermione",
+  "quote": "It's Levi-Oh-Sa, Not Levi-Oh-SAH!",
+  "ink_color": "Red",
+  "collection": "Harry Potter",
+  "release_year": 2026,
+  "edition": "Exclusive Edition",
+  "set": "Harry Potter, Hermione and Ron",
+  "notes": "",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/hp-002.webp"
+}

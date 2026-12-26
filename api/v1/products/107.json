@@ -1,0 +1,15 @@
+{
+  "id": 107,
+  "range": "Erasable Pen",
+  "reference": "EP0086",
+  "number": "086",
+  "name": "Hen",
+  "quote": "I Care a Lot",
+  "ink_color": "Red",
+  "collection": "The Real Ones",
+  "release_year": 2026,
+  "edition": "Standard",
+  "set": "Standalone",
+  "notes": "",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/086.webp"
+}

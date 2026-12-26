@@ -1,0 +1,15 @@
+{
+  "id": 42,
+  "range": "Erasable Pen",
+  "reference": "EP0026",
+  "number": "026",
+  "name": "Mummy",
+  "quote": "Groowrrr!",
+  "ink_color": "Black",
+  "collection": "The Real Ones",
+  "release_year": 2023,
+  "edition": "Limited Edition",
+  "set": "Boo Crew",
+  "notes": "",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/026.webp"
+}

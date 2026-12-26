@@ -1,0 +1,15 @@
+{
+  "id": 31,
+  "range": "Erasable Pen",
+  "reference": "EP0015",
+  "number": "015",
+  "name": "Panda",
+  "quote": "Warm Wishes",
+  "ink_color": "Black",
+  "collection": "The Real Ones",
+  "release_year": 2022,
+  "edition": "Limited Edition",
+  "set": "Naughty or Nice? (2022)",
+  "notes": "",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/015.webp"
+}

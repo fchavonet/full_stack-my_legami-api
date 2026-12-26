@@ -1,0 +1,15 @@
+{
+  "id": 58,
+  "range": "Erasable Pen",
+  "reference": "EP0037",
+  "number": "037",
+  "name": "Santa Claus",
+  "quote": "Ho! Ho! Ho!",
+  "ink_color": "Red",
+  "collection": "The Real Ones",
+  "release_year": 2024,
+  "edition": "Limited Edition",
+  "set": "Naughty or Nice",
+  "notes": "",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/037.webp"
+}

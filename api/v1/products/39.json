@@ -1,0 +1,15 @@
+{
+  "id": 39,
+  "range": "Erasable Pen",
+  "reference": "EP0023",
+  "number": "023",
+  "name": "Penguin",
+  "quote": "Merry & Brrright",
+  "ink_color": "Blue",
+  "collection": "The Real Ones",
+  "release_year": 2023,
+  "edition": "Limited Edition",
+  "set": "Christmas Edition 2023",
+  "notes": "",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/023.webp"
+}

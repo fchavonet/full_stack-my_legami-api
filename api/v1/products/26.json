@@ -1,0 +1,15 @@
+{
+  "id": 26,
+  "range": "Erasable Pen",
+  "reference": "EP0011",
+  "number": "011★",
+  "name": "Bunny",
+  "quote": "Don't Worry Be Hoppy",
+  "ink_color": "Purple",
+  "collection": "The Real Ones",
+  "release_year": 2022,
+  "edition": "Standard",
+  "set": "Standalone",
+  "notes": "First version with a small star",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/011-s.webp"
+}

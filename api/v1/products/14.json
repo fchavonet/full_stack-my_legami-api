@@ -1,0 +1,15 @@
+{
+  "id": 14,
+  "range": "Erasable Pen",
+  "reference": "EP0006",
+  "number": "006-A",
+  "name": "Shark",
+  "quote": "Shark Attack",
+  "ink_color": "Blue",
+  "collection": "The Real Ones",
+  "release_year": 2023,
+  "edition": "Standard",
+  "set": "Standalone",
+  "notes": "",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/006-a.webp"
+}

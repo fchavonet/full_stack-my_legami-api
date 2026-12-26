@@ -1,0 +1,15 @@
+{
+  "id": 50,
+  "range": "Erasable Pen",
+  "reference": "EP0032",
+  "number": "032",
+  "name": "Seahorse",
+  "quote": "Ride The Waves",
+  "ink_color": "Purple",
+  "collection": "The Real Ones",
+  "release_year": 2024,
+  "edition": "Standard",
+  "set": "Under the Sea",
+  "notes": "",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/032.webp"
+}

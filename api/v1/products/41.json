@@ -1,0 +1,15 @@
+{
+  "id": 41,
+  "range": "Erasable Pen",
+  "reference": "EP0025",
+  "number": "025",
+  "name": "Frankenstein",
+  "quote": "Peek-A-Boo",
+  "ink_color": "Green",
+  "collection": "The Real Ones",
+  "release_year": 2023,
+  "edition": "Limited Edition",
+  "set": "Boo Crew",
+  "notes": "",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/025.webp"
+}

@@ -1,0 +1,15 @@
+{
+  "id": 69,
+  "range": "Erasable Pen",
+  "reference": "EP0048",
+  "number": "048",
+  "name": "Cow",
+  "quote": "Always In The Moood",
+  "ink_color": "Black",
+  "collection": "The Real Ones",
+  "release_year": 2025,
+  "edition": "Standard",
+  "set": "Farm Sweet Farm",
+  "notes": "",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/048.webp"
+}

@@ -1,0 +1,15 @@
+{
+  "id": 66,
+  "range": "Erasable Pen",
+  "reference": "EP0045",
+  "number": "045",
+  "name": "Butterfly",
+  "quote": "You Are Beautiful",
+  "ink_color": "Pink",
+  "collection": "The Real Ones",
+  "release_year": 2025,
+  "edition": "Standard",
+  "set": "Standalone",
+  "notes": "",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/045.webp"
+}

@@ -1,0 +1,15 @@
+{
+  "id": 100,
+  "range": "Erasable Pen",
+  "reference": "EP0079",
+  "number": "079",
+  "name": "Donkey",
+  "quote": "Better Than A Unicorn",
+  "ink_color": "Green",
+  "collection": "The Real Ones",
+  "release_year": 2026,
+  "edition": "Standard",
+  "set": "Standalone",
+  "notes": "Reissue with a new EP code",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/079.webp"
+}

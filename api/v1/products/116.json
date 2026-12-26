@@ -1,0 +1,15 @@
+{
+  "id": 116,
+  "range": "Erasable Pen",
+  "reference": "EP0095",
+  "number": "095-A",
+  "name": "Vampire Panda",
+  "quote": "Here For The Boo-ffet",
+  "ink_color": "Red",
+  "collection": "The Real Ones",
+  "release_year": 2026,
+  "edition": "Limited Edition",
+  "set": "Spooky Party",
+  "notes": "Sold in a blind box",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/095-a.webp"
+}

@@ -1,0 +1,15 @@
+{
+  "id": 61,
+  "range": "Erasable Pen",
+  "reference": "EP0040",
+  "number": "040",
+  "name": "Bat",
+  "quote": "Too Cute To Spook",
+  "ink_color": "Black",
+  "collection": "The Real Ones",
+  "release_year": 2024,
+  "edition": "Limited Edition",
+  "set": "Standalone",
+  "notes": "Only sold in the United Kingdom",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/040.webp"
+}

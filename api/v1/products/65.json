@@ -1,0 +1,15 @@
+{
+  "id": 65,
+  "range": "Erasable Pen",
+  "reference": "EP0044",
+  "number": "044",
+  "name": "Tiger",
+  "quote": "Grrreat Adventure",
+  "ink_color": "Orange",
+  "collection": "The Real Ones",
+  "release_year": 2025,
+  "edition": "Standard",
+  "set": "Standalone",
+  "notes": "",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/044.webp"
+}

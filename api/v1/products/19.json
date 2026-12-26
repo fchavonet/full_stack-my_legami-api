@@ -1,0 +1,15 @@
+{
+  "id": 19,
+  "range": "Erasable Pen",
+  "reference": "EP0009",
+  "number": "009",
+  "name": "Astronaut",
+  "quote": "Space Explorer",
+  "ink_color": "Black",
+  "collection": "The Real Ones",
+  "release_year": 2023,
+  "edition": "Standard",
+  "set": "Standalone",
+  "notes": "",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/009.webp"
+}

@@ -1,0 +1,15 @@
+{
+  "id": 8,
+  "range": "Erasable Pen",
+  "reference": "EP0003",
+  "number": "003★",
+  "name": "Koala",
+  "quote": "Take It Easy",
+  "ink_color": "Red",
+  "collection": "The Real Ones",
+  "release_year": 2019,
+  "edition": "Standard",
+  "set": "Standalone",
+  "notes": "First version with a small star",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/003-s.webp"
+}

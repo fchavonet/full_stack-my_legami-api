@@ -1,0 +1,15 @@
+{
+  "id": 122,
+  "range": "Erasable Pen",
+  "reference": "HPEP0004",
+  "number": "004",
+  "name": "Harry Potter",
+  "quote": "Gryffindor Common Room",
+  "ink_color": "Black",
+  "collection": "Harry Potter",
+  "release_year": 2026,
+  "edition": "Exclusive Edition",
+  "set": "Standalone",
+  "notes": "",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/hp-004.webp"
+}

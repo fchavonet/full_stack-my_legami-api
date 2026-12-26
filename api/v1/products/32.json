@@ -1,0 +1,15 @@
+{
+  "id": 32,
+  "range": "Erasable Pen",
+  "reference": "EP0016",
+  "number": "016",
+  "name": "Bear",
+  "quote": "Be Joyful",
+  "ink_color": "Red",
+  "collection": "The Real Ones",
+  "release_year": 2022,
+  "edition": "Limited Edition",
+  "set": "Naughty or Nice? (2022)",
+  "notes": "",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/016.webp"
+}

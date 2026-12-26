@@ -1,0 +1,15 @@
+{
+  "id": 119,
+  "range": "Erasable Pen",
+  "reference": "HPEP0001",
+  "number": "001",
+  "name": "Harry Potter",
+  "quote": "I Want To Be A Wizard",
+  "ink_color": "Black",
+  "collection": "Harry Potter",
+  "release_year": 2026,
+  "edition": "Exclusive Edition",
+  "set": "Harry Potter, Hermione and Ron",
+  "notes": "",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/hp-001.webp"
+}

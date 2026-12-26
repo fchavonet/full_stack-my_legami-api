@@ -1,0 +1,15 @@
+{
+  "id": 117,
+  "range": "Erasable Pen",
+  "reference": "EP0095",
+  "number": "095-B",
+  "name": "Vampire Panda",
+  "quote": "Bam-Boo!",
+  "ink_color": "Black",
+  "collection": "The Real Ones",
+  "release_year": 2026,
+  "edition": "Magic Limited Edition",
+  "set": "Spooky Party",
+  "notes": "Sold in a blind box, 1 in 25 chance",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/095-b.webp"
+}

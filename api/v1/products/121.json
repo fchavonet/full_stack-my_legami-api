@@ -1,0 +1,15 @@
+{
+  "id": 121,
+  "range": "Erasable Pen",
+  "reference": "HPEP0003",
+  "number": "003",
+  "name": "Ron",
+  "quote": "Weasley Is Our King",
+  "ink_color": "Blue",
+  "collection": "Harry Potter",
+  "release_year": 2026,
+  "edition": "Exclusive Edition",
+  "set": "Harry Potter, Hermione and Ron",
+  "notes": "",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/hp-003.webp"
+}

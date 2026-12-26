@@ -1,0 +1,15 @@
+{
+  "id": 67,
+  "range": "Erasable Pen",
+  "reference": "EP0046",
+  "number": "046",
+  "name": "Bunny",
+  "quote": "No-Bunny Like You",
+  "ink_color": "Pink",
+  "collection": "The Real Ones",
+  "release_year": 2025,
+  "edition": "Limited Edition",
+  "set": "Hoppy Easter",
+  "notes": "",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/046.webp"
+}

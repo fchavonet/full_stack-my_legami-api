@@ -1,0 +1,15 @@
+{
+  "id": 48,
+  "range": "Erasable Pen",
+  "reference": "EP0030",
+  "number": "030",
+  "name": "Turtle",
+  "quote": "Free As The Ocean",
+  "ink_color": "Turquoise",
+  "collection": "The Real Ones",
+  "release_year": 2024,
+  "edition": "Standard",
+  "set": "Under the Sea",
+  "notes": "",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/030.webp"
+}

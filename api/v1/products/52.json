@@ -1,0 +1,15 @@
+{
+  "id": 52,
+  "range": "Erasable Pen",
+  "reference": "",
+  "number": "LE",
+  "name": "Clownfish",
+  "quote": "Never Stop Exploring",
+  "ink_color": "Black",
+  "collection": "The Real Ones",
+  "release_year": 2024,
+  "edition": "Limited Edition",
+  "set": "Under the Sea",
+  "notes": "EP code replaced by the words LIMITED EDITION",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/le-clownfish.webp"
+}

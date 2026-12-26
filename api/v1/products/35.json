@@ -1,0 +1,15 @@
+{
+  "id": 35,
+  "range": "Erasable Pen",
+  "reference": "EP0019",
+  "number": "019",
+  "name": "Giraffe",
+  "quote": "Head In The Clouds",
+  "ink_color": "Black",
+  "collection": "The Real Ones",
+  "release_year": 2023,
+  "edition": "Standard",
+  "set": "Wild Savannah",
+  "notes": "",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/019.webp"
+}

@@ -1,0 +1,15 @@
+{
+  "id": 60,
+  "range": "Erasable Pen",
+  "reference": "EP0039",
+  "number": "039",
+  "name": "Elf",
+  "quote": "Naughty Or Nice?",
+  "ink_color": "Green",
+  "collection": "The Real Ones",
+  "release_year": 2024,
+  "edition": "Limited Edition",
+  "set": "Naughty or Nice",
+  "notes": "",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/039.webp"
+}

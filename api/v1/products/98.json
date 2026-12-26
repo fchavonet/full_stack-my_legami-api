@@ -1,0 +1,15 @@
+{
+  "id": 98,
+  "range": "Erasable Pen",
+  "reference": "EP0077",
+  "number": "077",
+  "name": "Cow",
+  "quote": "Always In The Moood",
+  "ink_color": "Black",
+  "collection": "The Real Ones",
+  "release_year": 2026,
+  "edition": "Standard",
+  "set": "Standalone",
+  "notes": "Reissue with a new EP code",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/077.webp"
+}

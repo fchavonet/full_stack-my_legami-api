@@ -1,0 +1,15 @@
+{
+  "id": 73,
+  "range": "Erasable Pen",
+  "reference": "EP0052",
+  "number": "052",
+  "name": "Bear",
+  "quote": "May Your Dreams Come True",
+  "ink_color": "Red",
+  "collection": "The Real Ones",
+  "release_year": 2025,
+  "edition": "Limited Edition",
+  "set": "Advent Calendar 2025",
+  "notes": "",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/052.webp"
+}

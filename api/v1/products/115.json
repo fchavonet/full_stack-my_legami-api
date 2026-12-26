@@ -1,0 +1,15 @@
+{
+  "id": 115,
+  "range": "Erasable Pen",
+  "reference": "EP0094",
+  "number": "094",
+  "name": "Husky",
+  "quote": "Awooo-La-La",
+  "ink_color": "Black",
+  "collection": "The Real Ones",
+  "release_year": 2026,
+  "edition": "Limited Edition",
+  "set": "Dream Peaks",
+  "notes": "Miniature version of the standard pen",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/094.webp"
+}

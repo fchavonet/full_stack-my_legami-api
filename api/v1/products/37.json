@@ -1,0 +1,15 @@
+{
+  "id": 37,
+  "range": "Erasable Pen",
+  "reference": "EP0021",
+  "number": "021",
+  "name": "Fox",
+  "quote": "Foxtastic Holidays",
+  "ink_color": "Green",
+  "collection": "The Real Ones",
+  "release_year": 2023,
+  "edition": "Limited Edition",
+  "set": "Christmas Edition 2023",
+  "notes": "",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/021.webp"
+}

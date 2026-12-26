@@ -1,0 +1,15 @@
+{
+  "id": 33,
+  "range": "Erasable Pen",
+  "reference": "EP0017",
+  "number": "017",
+  "name": "Lion",
+  "quote": "The King",
+  "ink_color": "Orange",
+  "collection": "The Real Ones",
+  "release_year": 2023,
+  "edition": "Standard",
+  "set": "Wild Savannah",
+  "notes": "The tuft (mane) can sit in different positions: it's random, not a separate edition",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/017.webp"
+}

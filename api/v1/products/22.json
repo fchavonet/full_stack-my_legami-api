@@ -1,0 +1,15 @@
+{
+  "id": 22,
+  "range": "Erasable Pen",
+  "reference": "EP0010",
+  "number": "010",
+  "name": "Llama",
+  "quote": "No Probllama",
+  "ink_color": "Blue",
+  "collection": "The Real Ones",
+  "release_year": 2022,
+  "edition": "Standard",
+  "set": "Standalone",
+  "notes": "",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/010.webp"
+}

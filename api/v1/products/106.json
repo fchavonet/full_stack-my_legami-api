@@ -1,0 +1,15 @@
+{
+  "id": 106,
+  "range": "Erasable Pen",
+  "reference": "EP0085",
+  "number": "085",
+  "name": "Gorilla",
+  "quote": "Wild but Kind",
+  "ink_color": "Black",
+  "collection": "The Real Ones",
+  "release_year": 2026,
+  "edition": "Standard",
+  "set": "Standalone",
+  "notes": "",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/085.webp"
+}

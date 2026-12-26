@@ -1,0 +1,15 @@
+{
+  "id": 123,
+  "range": "Erasable Pen",
+  "reference": "HPEP0005",
+  "number": "005",
+  "name": "Hedwig",
+  "quote": "Owl Post",
+  "ink_color": "Blue",
+  "collection": "Harry Potter",
+  "release_year": 2026,
+  "edition": "Exclusive Edition",
+  "set": "Standalone",
+  "notes": "",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/hp-005.webp"
+}

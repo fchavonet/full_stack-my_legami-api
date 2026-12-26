@@ -1,0 +1,15 @@
+{
+  "id": 70,
+  "range": "Erasable Pen",
+  "reference": "EP0049",
+  "number": "049",
+  "name": "Pig",
+  "quote": "Rock'n'Rolling",
+  "ink_color": "Pink",
+  "collection": "The Real Ones",
+  "release_year": 2025,
+  "edition": "Standard",
+  "set": "Farm Sweet Farm",
+  "notes": "",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/049.webp"
+}

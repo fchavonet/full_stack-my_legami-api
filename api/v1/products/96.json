@@ -1,0 +1,15 @@
+{
+  "id": 96,
+  "range": "Erasable Pen",
+  "reference": "EP0075",
+  "number": "075",
+  "name": "Parrot",
+  "quote": "Life is better with you",
+  "ink_color": "Turquoise",
+  "collection": "The Real Ones",
+  "release_year": 2026,
+  "edition": "Limited Edition",
+  "set": "Better Together",
+  "notes": "",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/075.webp"
+}

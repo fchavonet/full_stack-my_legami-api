@@ -1,0 +1,15 @@
+{
+  "id": 11,
+  "range": "Erasable Pen",
+  "reference": "EP0005",
+  "number": "005★",
+  "name": "Cat",
+  "quote": "Be Curious",
+  "ink_color": "Black",
+  "collection": "The Real Ones",
+  "release_year": 2020,
+  "edition": "Standard",
+  "set": "Standalone",
+  "notes": "First version with a small star",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/005-s.webp"
+}

@@ -1,0 +1,15 @@
+{
+  "id": 38,
+  "range": "Erasable Pen",
+  "reference": "EP0022",
+  "number": "022",
+  "name": "Bear",
+  "quote": "Greetings From The North Pole",
+  "ink_color": "Red",
+  "collection": "The Real Ones",
+  "release_year": 2023,
+  "edition": "Limited Edition",
+  "set": "Christmas Edition 2023",
+  "notes": "",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/022.webp"
+}

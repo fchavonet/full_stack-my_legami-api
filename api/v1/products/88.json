@@ -1,0 +1,15 @@
+{
+  "id": 88,
+  "range": "Erasable Pen",
+  "reference": "EP0067",
+  "number": "067",
+  "name": "Bear",
+  "quote": "Dream Big",
+  "ink_color": "Red",
+  "collection": "The Real Ones",
+  "release_year": 2026,
+  "edition": "Standard",
+  "set": "Standalone",
+  "notes": "Reissue with a new EP code",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/067.webp"
+}

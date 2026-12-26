@@ -1,0 +1,15 @@
+{
+  "id": 18,
+  "range": "Erasable Pen",
+  "reference": "EP0008",
+  "number": "008★",
+  "name": "Pig",
+  "quote": "Think Pink",
+  "ink_color": "Pink",
+  "collection": "The Real Ones",
+  "release_year": 2021,
+  "edition": "Standard",
+  "set": "Standalone",
+  "notes": "First version with a small star",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/008-s.webp"
+}

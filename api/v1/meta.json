@@ -1,0 +1,65 @@
+{
+  "version": "1.0.0",
+  "generated_at": "2026-12-26T15:38:03.712Z",
+  "counts": {
+    "products": 123,
+    "ranges": 1,
+    "collections": 2,
+    "sets": 18,
+    "editions": 4
+  },
+  "ranges": {
+    "Erasable Pen": 123
+  },
+  "collections": {
+    "The Real Ones": 118,
+    "Harry Potter": 5
+  },
+  "release_years": {
+    "2018": 3,
+    "2019": 4,
+    "2020": 4,
+    "2021": 6,
+    "2022": 11,
+    "2023": 13,
+    "2024": 23,
+    "2025": 16,
+    "2026": 42
+  },
+  "editions": {
+    "Standard": 70,
+    "Limited Edition": 46,
+    "Magic Limited Edition": 1,
+    "Exclusive Edition": 5
+  },
+  "sets": {
+    "Standalone": 66,
+    "Naughty or Nice? (2022)": 3,
+    "Wild Savannah": 3,
+    "Christmas Edition 2023": 3,
+    "Boo Crew": 9,
+    "Better Together": 4,
+    "Under the Sea": 6,
+    "Naughty or Nice": 3,
+    "Advent Calendar 2024": 1,
+    "Hoppy Easter": 2,
+    "Farm Sweet Farm": 4,
+    "Advent Calendar 2025": 1,
+    "The Nutcracker": 3,
+    "Fur-ever Friends": 3,
+    "Advent Calendar 2026": 1,
+    "Dream Peaks": 5,
+    "Spooky Party": 3,
+    "Harry Potter, Hermione and Ron": 3
+  },
+  "ink_colors": {
+    "Black": 35,
+    "Red": 21,
+    "Blue": 24,
+    "Green": 10,
+    "Pink": 10,
+    "Purple": 9,
+    "Turquoise": 7,
+    "Orange": 6
+  }
+}

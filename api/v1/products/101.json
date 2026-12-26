@@ -1,0 +1,15 @@
+{
+  "id": 101,
+  "range": "Erasable Pen",
+  "reference": "EP0080",
+  "number": "080",
+  "name": "Rooster",
+  "quote": "Rise And Shine",
+  "ink_color": "Red",
+  "collection": "The Real Ones",
+  "release_year": 2026,
+  "edition": "Standard",
+  "set": "Standalone",
+  "notes": "Reissue with a new EP code",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/080.webp"
+}

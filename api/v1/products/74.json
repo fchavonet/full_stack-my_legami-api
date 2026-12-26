@@ -1,0 +1,15 @@
+{
+  "id": 74,
+  "range": "Erasable Pen",
+  "reference": "EP0053",
+  "number": "053",
+  "name": "Zombie",
+  "quote": "All You Can Eat",
+  "ink_color": "Black",
+  "collection": "The Real Ones",
+  "release_year": 2025,
+  "edition": "Limited Edition",
+  "set": "Boo Crew",
+  "notes": "",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/053.webp"
+}

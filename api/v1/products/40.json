@@ -1,0 +1,15 @@
+{
+  "id": 40,
+  "range": "Erasable Pen",
+  "reference": "EP0024",
+  "number": "024",
+  "name": "Bear",
+  "quote": "Dream Big",
+  "ink_color": "Red",
+  "collection": "The Real Ones",
+  "release_year": 2023,
+  "edition": "Standard",
+  "set": "Standalone",
+  "notes": "",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/024.webp"
+}

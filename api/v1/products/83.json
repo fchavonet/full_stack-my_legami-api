@@ -1,0 +1,15 @@
+{
+  "id": 83,
+  "range": "Erasable Pen",
+  "reference": "EP0062",
+  "number": "062",
+  "name": "Cat",
+  "quote": "Be Curious",
+  "ink_color": "Black",
+  "collection": "The Real Ones",
+  "release_year": 2026,
+  "edition": "Standard",
+  "set": "Standalone",
+  "notes": "Reissue with a new EP code",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/062.webp"
+}

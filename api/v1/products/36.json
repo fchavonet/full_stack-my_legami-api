@@ -1,0 +1,15 @@
+{
+  "id": 36,
+  "range": "Erasable Pen",
+  "reference": "EP0020",
+  "number": "020",
+  "name": "Corgi",
+  "quote": "Feelin' Corgeous",
+  "ink_color": "Black",
+  "collection": "The Real Ones",
+  "release_year": 2023,
+  "edition": "Standard",
+  "set": "Standalone",
+  "notes": "",
+  "image": "https://fchavonet.github.io/full_stack-my_legami-api/assets/images/legami/020.webp"
+}
