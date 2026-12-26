@@ -1,0 +1,26 @@
+
+{
+  "homepage": "https://github.com/fchavonet/full_stack-my_legami-api",
+  "name": "my_legami-api",
+  "version": "1.0.0",
+  "description": "My Legami API",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fchavonet/full_stack-my_legami-api"
+  },
+  "author": "Fabien Chavonet <fchavonet@mail.fr> (https://fchavonet.dev/)",
+  "license": "MIT",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node build.mjs --check",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "csv-parse": "^5.5.6",
+    "fs-extra": "^11.2.0",
+    "vitest": "^3.2.4"
+  }
+}

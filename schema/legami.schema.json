@@ -1,0 +1,79 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://raw.githubusercontent.com/fchavonet/full_stack-my_legami-api/main/schema/legami.schema.json",
+  "title": "Legami Product",
+  "type": "object",
+  "required": [
+    "id",
+    "range",
+    "reference",
+    "number",
+    "name",
+    "quote",
+    "ink_color",
+    "collection",
+    "release_year",
+    "edition",
+    "set",
+    "notes",
+    "image"
+  ],
+  "properties": {
+    "id": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "range": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reference": {
+      "type": "string"
+    },
+    "number": {
+      "type": "string",
+      "minLength": 1
+    },
+    "name": {
+      "type": "string"
+    },
+    "quote": {
+      "type": "string"
+    },
+    "ink_color": {
+      "type": "string"
+    },
+    "collection": {
+      "type": "string",
+      "minLength": 1
+    },
+    "release_year": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1900
+    },
+    "edition": {
+      "type": "string"
+    },
+    "set": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "image": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "uri"
+        },
+        {
+          "const": ""
+        }
+      ]
+    }
+  },
+  "additionalProperties": false
+}
